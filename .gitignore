@@ -1,0 +1,31 @@
+# Rust build artifacts
+/target/
+Cargo.lock
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test output files
+*.json
+*.xml
+*.yaml
+*.yml
+test_*
+final-*
+detailed-*
+
+# Validation scripts output
+bounty_validation.py
+validate_bounty.sh
+
+# Temporary files
+*.tmp
+*.temp
